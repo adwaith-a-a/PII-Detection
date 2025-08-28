@@ -1,0 +1,4 @@
+text,pii_report,masked_text
+"Email bob@example.org, phone 9876543210","{'text': 'Email bob@example.org, phone 9876543210', 'regex': {'Email': ['bob@example.org'], 'Phone': ['9876543210']}, 'spacy': {'PERSON': ['Email bob@example.org']}, 'presidio': []}","Email [REDACTED], phone [REDACTED]"
+"PAN ABCDE1234F, visited Kochi","{'text': 'PAN ABCDE1234F, visited Kochi', 'regex': {'PAN': ['ABCDE1234F']}, 'spacy': {'ORG': ['PAN ABCDE1234F']}, 'presidio': []}","PAN [REDACTED], visited Kochi"
+Aadhaar 1111 2222 3333; IP 192.168.1.10,"{'text': 'Aadhaar 1111 2222 3333; IP 192.168.1.10', 'regex': {'Aadhaar': ['1111 2222 3333'], 'IPv4': ['192.168.1.10']}, 'spacy': {'ORG': ['Aadhaar 1111'], 'DATE': ['2222 3333']}, 'presidio': []}",Aadhaar [REDACTED]; IP 192.168.1.10
